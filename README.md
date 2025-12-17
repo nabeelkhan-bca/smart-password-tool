@@ -1,12 +1,12 @@
+A simple Python CLI tool to:
+- Check password strength
+- Generate strong random passwords
+-
 ## How Others Can Use This Project
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/nabeelkhan-bca/smart-password-tool.git# 🔐 Smart Password Tool (Python)
-
-A simple Python CLI tool to:
-- Check password strength
-- Generate strong random passwords
+git clone https://github.com/nabeelkhan-bca/smart-password-tool.git
 
 ## Features
 - Password strength check (Weak / Medium / Strong)
